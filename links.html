@@ -37,7 +37,7 @@ button,.btn{appearance:none;border:0;cursor:pointer;border-radius:999px;padding:
 </div>
 <script>
 const BASE=location.href.replace(/links\.html.*$/,'');
-const DEF=['Sat Sri Akal {name} ji 🙏','','With the blessings of Waheguru Ji, the Pannu family warmly invites you and your family to the wedding celebrations of their daughter','*Simran Kaur Pannu & Jaswinder Singh Chahal*','','🙏 Bhog Sri Akhand Path Sahib · Mon 8 Feb, 10 am','🪔 Sufi Night · Wed 10 Feb, 8 pm','🌼 Mehndi & Haldi · Thu 11 Feb','💍 Anand Karaj · Sat 13 Feb 2027','','Your personal invitation 💌','{link}'].join('\n');
+const DEF=['Sat Sri Akal {name} ji 🙏','','With the blessings of Waheguru Ji, the Pannu family warmly invites you and your family to the wedding celebrations of their daughter','*Simran Kaur Pannu & Jaswinder Singh Chahal*','','🙏 Bhog Sri Akhand Path Sahib · Mon 8 Feb, 10 am','🪔 Sufi Night · Wed 10 Feb, 8 pm','🌼 Haldi & Mehndi · Thu 11 Feb','💍 Anand Karaj · Sat 13 Feb 2027','','Your personal invitation 💌','{link}'].join('\n');
 const $=q=>document.querySelector(q), names=$('#names'), msg=$('#msg');
 try{ names.value=localStorage.getItem('glb-names')||''; msg.value=localStorage.getItem('glb-msg')||DEF; }catch(e){ msg.value=DEF; }
 let made=[];
